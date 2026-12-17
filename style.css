@@ -45,6 +45,7 @@ body {
 
 html {
   scrollbar-width: none;
+  overscroll-behavior: none;
 }
 
 html::-webkit-scrollbar {
